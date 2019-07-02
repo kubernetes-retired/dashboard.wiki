@@ -169,6 +169,6 @@ e.g.
 
 This runs container with `bash` command.
 
-### To access with another console to running development container
+### To access console inside of running development container
 
 1. Run `docker exec -it k8s-dashboard-dev gosu user bash`.
