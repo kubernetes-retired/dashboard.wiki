@@ -12,8 +12,7 @@ To access Dashboard directly (without `kubectl proxy`) valid certificates should
 
 By default self-signed certificates are generated and stored in-memory. In case you would like to use your custom certificates follow the below steps, otherwise skip directly to the Dashboard deploy part. 
 
-Custom certificates have to be stored in a secret named `kubernetes-dashboard-certs` in `kube-system`
-namespace. Assuming that you have `dashboard.crt` and `dashboard.key` files stored under `$HOME/certs` directory,
+Custom certificates have to be stored in a secret named `kubernetes-dashboard-certs` in the same namespace as Kubernetes Dashboard. Assuming that you have `dashboard.crt` and `dashboard.key` files stored under `$HOME/certs` directory,
 you should create secret with contents of these files:
 
 ```bash
