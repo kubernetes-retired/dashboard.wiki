@@ -1,9 +1,5 @@
-![Roadmap](https://github.com/kubernetes/dashboard/blob/master/docs/devel/images/roadmap.png)
-
 The following table contains a priority-ordered list of work items and features the team
 plans to work on (as of March 2016).
-
-P0 items are considered blockers for next (`1.x`) release. All else is tackled on best effort basis.
 
 |Area                         |Item                   |Relative priority        | Status |
 |-----------------------------|-----------------------|-------------------------|--------|
