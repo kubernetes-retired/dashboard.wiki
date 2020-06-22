@@ -9,7 +9,6 @@ P0 items are considered blockers for next (`1.x`) release. All else is tackled o
 |-----------------------------|-----------------------|-------------------------|--------|
 |View cluster resources       |Next iteration of UX that scales for all Kubernetes resources and various use cases|P0||
 |View cluster resources       |Show events for resources|P1|
-|Monitoring/troubleshooting   |Sparklines/metrics/graphs for Nodes|P1|done|
 |Monitoring/troubleshooting   |Sparklines/metrics/graphs for Containers|P1|
 |Monitoring/troubleshooting   |Sparklines/metrics/graphs for Pods|P1|
 |Create apps                  |Deploy form: migrate to Deployment objects|P1|
