@@ -3,8 +3,6 @@ plans to work on (as of March 2016).
 
 |Area                         |Item                   |Relative priority        | Status |
 |-----------------------------|-----------------------|-------------------------|--------|
-|View cluster resources       |Next iteration of UX that scales for all Kubernetes resources and various use cases|P0||
-|View cluster resources       |Show events for resources|P1|
 |Monitoring/troubleshooting   |Sparklines/metrics/graphs for Containers|P1|
 |Monitoring/troubleshooting   |Sparklines/metrics/graphs for Pods|P1|
 |Create apps                  |Deploy form: migrate to Deployment objects|P1|
