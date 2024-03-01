@@ -8,7 +8,6 @@ plans to work on (as of March 2016).
 |Monitoring/troubleshooting   |Sparklines/metrics/graphs for Containers|P1|
 |Monitoring/troubleshooting   |Sparklines/metrics/graphs for Pods|P1|
 |Create apps                  |Deploy form: migrate to Deployment objects|P1|
-|Multi cluster (Ubernetes)    |Support multiple clusters in one UI|P1|
 |Security/IAM                 |Make the UI securely accessible from outside of a cluster|P1|
 |Security/IAM                 |Make the UI act on behalf of a user|P1|
 |Security/IAM                 |IAM: don't crash/work correctly when IAM is enabled|P1|
@@ -24,12 +23,9 @@ plans to work on (as of March 2016).
 |Monitoring/troubleshooting   |Sparklines/metrics/graphs for Services|P2|
 |Monitoring/troubleshooting   |Logs viewer: show logs for O(days) time period|P2|
 |Monitoring/troubleshooting   |Events viewer: handle large event streams - O(1k) events|P2|
-|Multi cluster (Ubernetes)    |Native support of Ubernetes control plane: Dashboard can talk to it|P2|
 |Security/IAM                 |IAM: support IAM as first class citzen (e.g., disable a button when cannot delete a resource)|P2|
 |View cluster resources       |<other resources> - list and basic details view|P3|
 |Monitoring/troubleshooting   |Sparklines/metrics/graphs for Replica Sets/Controllers/Deployments|P3|
 |Monitoring/troubleshooting   |Events viewer: aggregate events across pods/containers/controllers|P3|
 |Manage apps/resources        |Custom edit views on resources|P3|
 |Manage apps/resources        |Custom actions on specific resources (e.g., rollback on deployments)|P3|
-|Multi cluster (Ubernetes)    |Advanced Ubernetes features: auto-spreading, migration between clusters|P3|
-|Multi cluster (Ubernetes)    |Federated metrics|P4|
